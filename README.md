@@ -1,5 +1,6 @@
-<h1> Welcome to my profile </h1>
+<h1 align="center"> Welcome to my profile </h1>
 
+<div align="center">
 * 👂 My name is: Elyzha Sofia Alcera
 * 👩 Pronouns: she/her
 * 🔭 I’m currently working on Github Project
@@ -12,3 +13,4 @@
 * ⚡ Fun fact: lol
 
   <img src="https://th.bing.com/th/id/R.ccdc16d21796487178f15a9f9e3906f4?rik=4DNEY6LaaEv85g&riu=http%3a%2f%2fimages6.fanpop.com%2fimage%2fphotos%2f41500000%2fcute-golden-retriever-puppies-golden-retrievers-41563304-789-770.jpg&ehk=r7iCdCn4uPnlZ6jIdbsKmWF8Q8yeBzln0%2bPoxtZC6CM%3d&risl=&pid=ImgRaw&r=0">
+<img src="https://media1.tenor.com/m/_iNTPDlgTgEAAAAC/coffee-bara-capybara.gif">
